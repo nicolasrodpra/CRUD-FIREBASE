@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css">
+    <title>CRUD Firebase</title>
+
+</head>
+
+<body>
+
+    <h1>CRUD con Firebase</h1>
+
+    <!-- FORMULARIO -->
+    <input type="text" id="inp-nombre" placeholder="Nombre" />
+    <input type="email" id="inp-email" placeholder="Email" />
+    <br />
+    <button class="btn-guardar" onclick="guardar()">Guardar</button>
+    <button class="btn-cancelar" id="btn-cancelar" onclick="cancelar()" style="display:none">Cancelar</button>
+    <p id="mensaje"></p>
+
+    <!-- TABLA -->
+    <table>
+        <thead>
+            <tr>
+                <th>Nombre</th>
+                <th>Email</th>
+                <th>Acciones</th>
+            </tr>
+        </thead>
+        <tbody id="tabla-body"></tbody>
+    </table>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+    <script src="script.js"></script>
+
+</body>
+</html>
